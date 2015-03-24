@@ -68,4 +68,4 @@ The _TrafficLight_ object has a method dedicated to change its colour for a give
 ## Development of multi-agent systems
 The importance of multi-agent systems in this domain has been extensively covered in the literature. Using the framework to develop this systems does not require a complete restructure of the application, as the fundamental principles have been kept.
 
-**WE ARE STILL WORKING IN THIS PART OF THE TUTORIAL**
+**(WE ARE STILL WORKING IN THIS PART OF THE TUTORIAL)**
