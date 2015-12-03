@@ -7,7 +7,7 @@ As TraSMAPI was developed with object oriented design at its core, both the simu
 
 ### Initialization and configuration
 Any system developed based on this tool will have an instance of the class _TraSMAPI_. Inside the application, it represents the simulator and any communication with the simulator in general will be made through this instance.
-A typical setup of the system would be the following code:
+A typical setup of the system would be the following code ([utility class SumoConfig can be seen here](https://gist.github.com/tjiagoM/08e436e7e37f8fa006ac)):
 
         // Sumo initialization.
         Sumo sumo = new Sumo("guisim");
