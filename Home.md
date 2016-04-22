@@ -8,6 +8,8 @@
 
 This API offers a higher abstraction level than most of microscopic traffic simulators in such a way that the solution is independent from the microscopic simulator to use.
 
+[TOC]
+
 # Supported Simulators
 Currently, **TraSMAPI** only works with three microscopic simulators: [SUMO](https://github.com/STEMS-group/trasmapi-sumo), [AIMSUN](https://github.com/STEMS-group/trasmapi-aimsun) and [ITSUMO](https://github.com/STEMS-group/trasmapi-itsumo). Please have a look:
 * [trasmapi-sumo](https://github.com/STEMS-group/trasmapi-sumo)
