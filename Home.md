@@ -4,18 +4,18 @@
     </a>
 </p>
 
-**TraSMAPI** can be seen as a generic API for microscopic traffic that allows real-time communication between agents of urban traffic management (such as vehicles and traffic signals) and the environment created by various simulators. This tool was developed in LIACC (Artificial Intelligence and Computer Science Laboratory), University of Porto.
+**TraSMAPI** is a generic API used as bridge for microscopic traffic simulators that allows real-time communication between agents in the urban traffic context (such as vehicles, traffic lights and pedestrians) and the environment created by  various simulators. This tool was developed at LIACC (Artificial Intelligence and Computer Science Laboratory), University of Porto.
 
-This API offers a higher abstraction level than most of microscopic traffic simulators in such a way that the solution is independent from the microscopic simulator to use.
+This API offers a higher level of abstraction than most microscopic traffic simulators, in such a way that the solution is independent from the simulator in use.
 
 # Supported Simulators
-Currently, **TraSMAPI** only works with three microscopic simulators: [SUMO](https://github.com/STEMS-group/trasmapi-sumo), [AIMSUN](https://github.com/STEMS-group/trasmapi-aimsun) and [ITSUMO](https://github.com/STEMS-group/trasmapi-itsumo). Please have a look:
+Currently, **TraSMAPI** only works with three microscopic simulators: [SUMO](https://github.com/STEMS-group/trasmapi-sumo), [AIMSUN](https://github.com/STEMS-group/trasmapi-aimsun) and [ITSUMO](https://github.com/STEMS-group/trasmapi-itsumo). To learn how to run the TraSMAPI API for the available simulators please have a look at the respective repository:
 * [trasmapi-sumo](https://github.com/STEMS-group/trasmapi-sumo)
 * [trasmapi-aimsun](https://github.com/STEMS-group/trasmapi-aimsun)
 * [trasmapi-itsumo](https://github.com/STEMS-group/trasmapi-itsumo)
 
 # Usage
-**TraSMAPI** is implemented under the Java programming language. For using it in your Java project, create a _trasmapi_ package and clone the _genAPI_ folder into there.
+**TraSMAPI** is implemented using the Java programming language. To use it in your project, create a _trasmapi_ package and clone the _genAPI_ folder into there.
 
 ## Basics and Ad-hoc Systems
 
