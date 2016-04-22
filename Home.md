@@ -8,8 +8,6 @@
 
 This API offers a higher abstraction level than most of microscopic traffic simulators in such a way that the solution is independent from the microscopic simulator to use.
 
-[TOC]
-
 # Supported Simulators
 Currently, **TraSMAPI** only works with three microscopic simulators: [SUMO](https://github.com/STEMS-group/trasmapi-sumo), [AIMSUN](https://github.com/STEMS-group/trasmapi-aimsun) and [ITSUMO](https://github.com/STEMS-group/trasmapi-itsumo). Please have a look:
 * [trasmapi-sumo](https://github.com/STEMS-group/trasmapi-sumo)
@@ -132,6 +130,12 @@ public void newMessage()
 
 An agent may obtain the sender through the _getFrom()_ method. As the messages may be subclasses of the class _Message_, there is no need to parse them. The sender agent encapsulates the information in variables to be read by the receiver.
 
+## Integrating TraSMAPI with JADE 
+_We are still working in this part of the documentation_
+
+## Statistics module
+_We are still working in this part of the documentation_
+
 # Contributing
 
 We appreciate any help you could give by improving our code, documention, or by simpling [creating an issue](https://github.com/STEMS-group/trasmapi/issues).
@@ -146,3 +150,26 @@ We don't have any instructions for this. For the understanding of how you could 
 4. Push to the branch (`git push origin my_trasmapi`)
 5. Open a [Pull Request](https://github.com/STEMS-group/trasmapi/pulls)
 6. Enjoy a refreshing Diet Coke and wait
+
+
+# Published papers
+* [Timóteo, Ivo JPM, et al. "TraSMAPI: An API oriented towards Multi-Agent Systems real-time interaction with multiple Traffic Simulators." Intelligent Transportation Systems (ITSC), 2010 13th International IEEE Conference on. IEEE, 2010.](http://www.cs.cmu.edu/~maraujo/papers/itsc10.pdf)
+* [Timóteo, Ivo JPM, et al. "Using TraSMAPI for Developing Multi-Agent Intelligent Traffic Management Solutions." Advances on Practical Applications of Agents and Multiagent Systems. Springer Berlin Heidelberg, 2011. 119-128.](http://link.springer.com/chapter/10.1007%2F978-3-642-19875-5_16)
+* [Timóteo, Ivo JPM, et al. "Using TraSMAPI for the assessment of multi-agent traffic management solutions." Progress in Artificial Intelligence 1.2 (2012): 157-164.](http://link.springer.com/article/10.1007%2Fs13748-012-0013-y)
+* [Soares, Guilherme, et al. "An integrated framework for multi-agent traffic simulation using SUMO and JADE." SUMO2013, The first SUMO user conference. 2013.](http://paginas.fe.up.pt/~niadr/PUBLICATIONS/2013/SUMO2013b.pdf)
+* [Azevedo, Tiago, et al. "JADE, TraSMAPI and SUMO: a tool-chain for simulating traffic light control." Autonomous Agents and Multiagent Systems (AAMAS), 2014 8th International Workshop on Agents in Traffic and Transportation, ATT'14, held at the Thirteenth International Joint Conference on. 2014 ](http://agents.fel.cvut.cz/att2014/att2014_paper_16.pdf)
+
+# License
+Copyright 2016 STEMS-group
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
