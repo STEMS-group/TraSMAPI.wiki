@@ -51,7 +51,7 @@ The _close_ method is called with the objective of closing the connection to the
 
 ### Interaction with simulation elements
 
-The majority of the simulation elements can be manipulated by associating them with objects of the language. Please look into the documentation of each [supported simulator](#supported_simulators) in order to understand how to achieve this.
+The majority of the simulation elements can be manipulated by associating them with objects of the language. Please look into the documentation of each [supported simulator](#supported-simulators) in order to understand how to achieve this.
 
 ## Multi-Agent System Support
 
@@ -141,7 +141,7 @@ _We are still working in this part of the documentation_
 We appreciate any help you could give by improving our code, documention, or by simpling [creating an issue](https://github.com/STEMS-group/trasmapi/issues).
 
 ## Supporting a New Simulator
-We don't have any instructions for this. For the understanding of how you could do a new extension to **TraSMAPI**, have a look in the [supported simulators](#supported_simulators).
+We don't have any instructions for this. For the understanding of how you could do a new extension to **TraSMAPI**, have a look in the [supported simulators](#supported-simulators).
 
 ## Submitting a Pull Request
 1. Fork it.
