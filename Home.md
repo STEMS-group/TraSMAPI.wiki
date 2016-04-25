@@ -8,6 +8,19 @@
 
 This API offers a higher level of abstraction than most microscopic traffic simulators, in such a way that the solution is independent from the simulator in use.
 
+# Table of contents		
+	
+* [Supported Simulators](#supported-simulators)
+* [Usage](#usage)
+ * [Basics and Ad-hoc Systems](#basics-and-ad-hoc-systems)
+ * [Multi-Agent System Support](#multi-agent-system-support)
+ * [Integrating TraSMAPI with JADE](#integrating-trasmapi-with-jade)
+ * [Statistics Module](#statistics-module)		
+* [Contributing](#contributing)		
+* [Published papers](#published-papers)		
+* [License](#license)		
+
+
 # Supported Simulators
 Currently, **TraSMAPI** only works with three microscopic simulators: [SUMO](https://github.com/STEMS-group/trasmapi-sumo), [AIMSUN](https://github.com/STEMS-group/trasmapi-aimsun) and [ITSUMO](https://github.com/STEMS-group/trasmapi-itsumo). To learn how to run the TraSMAPI API for the available simulators please have a look at the respective repository:
 * [trasmapi-sumo](https://github.com/STEMS-group/trasmapi-sumo)
@@ -133,12 +146,12 @@ An agent may obtain the sender through the _getFrom()_ method. As the messages m
 ## Integrating TraSMAPI with JADE 
 _We are still working in this part of the documentation_
 
-## Statistics module
+## Statistics Module
 _We are still working in this part of the documentation_
 
 # Contributing
 
-We appreciate any help you could give by improving our code, documention, or by simpling [creating an issue](https://github.com/STEMS-group/trasmapi/issues).
+We appreciate any help you could give by improving our code, documention, or by simpling [creating an issue](https://github.com/STEMS-group/trasmapi/issues). If you wish you can contact us at stems.group@gmail.com
 
 ## Supporting a New Simulator
 We don't have any instructions for this. For the understanding of how you could do a new extension to **TraSMAPI**, have a look in the [supported simulators](#supported-simulators).
@@ -150,7 +163,6 @@ We don't have any instructions for this. For the understanding of how you could 
 4. Push to the branch (`git push origin my_trasmapi`)
 5. Open a [Pull Request](https://github.com/STEMS-group/trasmapi/pulls)
 6. Enjoy a refreshing Diet Coke and wait
-
 
 # Published papers
 * [Timóteo, Ivo JPM, et al. "TraSMAPI: An API oriented towards Multi-Agent Systems real-time interaction with multiple Traffic Simulators." Intelligent Transportation Systems (ITSC), 2010 13th International IEEE Conference on. IEEE, 2010.](http://www.cs.cmu.edu/~maraujo/papers/itsc10.pdf)
