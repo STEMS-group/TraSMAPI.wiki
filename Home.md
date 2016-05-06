@@ -169,7 +169,10 @@ We don't have any instructions for this. For the understanding of how you could 
 * [Timóteo, Ivo JPM, et al. "Using TraSMAPI for Developing Multi-Agent Intelligent Traffic Management Solutions." Advances on Practical Applications of Agents and Multiagent Systems. Springer Berlin Heidelberg, 2011. 119-128.](http://link.springer.com/chapter/10.1007%2F978-3-642-19875-5_16)
 * [Timóteo, Ivo JPM, et al. "Using TraSMAPI for the assessment of multi-agent traffic management solutions." Progress in Artificial Intelligence 1.2 (2012): 157-164.](http://link.springer.com/article/10.1007%2Fs13748-012-0013-y)
 * [Soares, Guilherme, et al. "An integrated framework for multi-agent traffic simulation using SUMO and JADE." SUMO2013, The first SUMO user conference. 2013.](http://paginas.fe.up.pt/~niadr/PUBLICATIONS/2013/SUMO2013b.pdf)
+* [Vilarinho, C., Soares, G., Macedo, J., Tavares, J. P. & Rossetti, R. J. F. 2013. Capability-Enhanced AIMSUN with Real-Time Signal Timing Control. Procedia - Social and Behavioral Sciences, EWGT2013 – 16th Meeting of the EURO Working Group on Transportation, 262-221.](https://paginas.fe.up.pt/~niadr/PUBLICATIONS/2013/EWGT2013_AIMSUN.pdf)
 * [Azevedo, Tiago, et al. "JADE, TraSMAPI and SUMO: a tool-chain for simulating traffic light control." Autonomous Agents and Multiagent Systems (AAMAS), 2014 8th International Workshop on Agents in Traffic and Transportation, ATT'14, held at the Thirteenth International Joint Conference on. 2014 ](http://agents.fel.cvut.cz/att2014/att2014_paper_16.pdf)
+* [Vilarinho, C. & Tavares, J. P. 2014. Real-time traffic signal settings at an isolated signal control intersection Transportation Research Procedia (TRPRO264)](https://www.researchgate.net/publication/275529329_Real-time_Traffic_Signal_Settings_at_an_Isolated_Signal_Control_Intersection)
+* [Vilarinho, C., Tavares, J. P. & Rossetti, R. J. 2015. A Conceptual MAS Model for Real-Time Traffic Control. Progress in Artificial Intelligence. Springer.](http://link.springer.com/chapter/10.1007%2F978-3-319-23485-4_17)
 
 # License
 Copyright 2016 STEMS-group
